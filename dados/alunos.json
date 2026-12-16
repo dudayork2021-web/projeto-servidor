@@ -1,0 +1,92 @@
+[
+    {
+        "matricula": "2026001",
+        "senha": "123456",
+        "nome": "Maria Eduarda",
+        "plano": "mensal",
+        "objetivo": "GANHAR MASSA MUSCULAR",
+        "treinos": [
+            {
+                "treino": "Treino A",
+                "exercicio": "perna",
+                "series": "4",
+                "peso": "100kg",
+                "faltas": 2
+            },
+            {
+                "treino": "Treino B",
+                "exercicio": "superiores",
+                "series": "4",
+                "peso": "20kg",
+                "faltas": 1
+            },
+            {
+                "treino": "Treino C",
+                "exercicio": "gluteos",
+                "series": "4",
+                "peso": "20kg",
+                "faltas": 0
+            }
+        ]
+    },
+    {
+        "matricula": "2026002",
+        "senha": "654321",
+        "nome": "Pedro Henrique",
+        "plano": "mensal",
+        "objetivo": "PERDER PESO",
+        "treinos": [
+            {
+                "treino": "Treino A",
+                "exercicio": "Biceps",
+                "series": "4",
+                "peso": "20kg",
+                "faltas":0
+            },
+            {
+                "treino": "Treino B",
+                "exercicio": "perna",
+                "series": "4",
+                "peso": "20kg",
+                "faltas": 1
+            },
+            {
+                "treino": "Treino C",
+                "exercicio": "Biceps",
+                "series": "4",
+                "peso": "20kg",
+                "faltas": 0
+            }
+        ]
+    },
+    {
+        "matricula": "2026003",
+        "senha": "abc123",
+        "nome": "Ana Costa",
+        "plano": "mensal",
+        "objetivo": "PERDER PESO",
+        "treinos": [
+            {
+                "treino": "Treino A",
+                "exercicio": "Pernas",
+                "series": "4",
+                "peso": "20kg",
+                "faltas": 0
+            },
+            {
+                "treino": "Treino B",
+                "exercicio": "perna",
+                "series": "4",
+                "peso": "20kg",
+                "faltas": 0
+            },
+            {
+                "treino": "Treino C",
+                "exercicio": "perna",
+                "series": "4",
+                "peso": "20kg",
+                "faltas": 0
+            }
+        ]
+    }
+]

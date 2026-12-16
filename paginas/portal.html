@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu boletim</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <main class="cartao">
+    <p class="etiqueta">ACADEMIA SMARTFIT</p>
+    <h1>Olá, {{NOME}}!</h1>
+    <p>Plano {{PLANO}} · Foco {{OBJETIVO}} · Matrícula {{MATRICULA}}</p>
+    <section class="resumo">
+      <div class="indicador">SERIES<strong>{{TOTAL_SERIES}}</strong></div>
+      <div class="indicador">TREINOS SEMANAIS<strong>{{TOTAL_TREINOS}}</strong></div>
+      <div class="indicador">Total de faltas<strong>{{TOTAL_FALTAS}}</strong></div>
+    </section>
+    <h2>CRONOGRAMA DE TREINOS</h2>
+    <div class="tabela">
+      <table>
+        <thead><tr><th>Treino</th><th>Exercício</th><th>Series</th><th>carga</th><th>Faltas</th></tr></thead>
+        <tbody>{{TABELA}}</tbody>
+      </table>
+    </div>
+    <a class="botao" href="/">Voltar ao login</a>
+  </main>
+</body>
+</html>
